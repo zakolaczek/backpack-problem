@@ -1,0 +1,6 @@
+Koszula flanelowa;75;7
+Spodnie dżinsowe;150;8
+Sweter;250;6
+Czapka baseballowa;35;4
+Kąpielówki;10;3
+Obuwie sportowe;100;9
